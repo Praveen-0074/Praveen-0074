@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Praveen S 👋
 
-<!--
-**Praveen-0074/Praveen-0074** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring Data Analyst
 
-Here are some ideas to get you started:
+I'm a BBA graduate interested in Data Analytics and Business Intelligence.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Skills
+- SQL
+- Power BI
+- Microsoft Excel
+- DAX
+- Power Query
+- Data Visualization
+- MySQL
+
+### Projects
+- E-Commerce Sales & Profit Analysis Dashboard — Power BI
+- E-Commerce Database Management System — MySQL
+
+### Connect with me
+- LinkedIn: https://www.linkedin.com/in/praveen-s007
